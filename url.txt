@@ -1,4 +1,5 @@
 https://raw.githubusercontent.com/qinok/mydz/refs/heads/main/dz.txt
+https://raw.githubusercontent.com/qinok/mydz/refs/heads/main/dzu.txt
 
 https://bestcf.pages.dev/random-region/JP/all.txt
 https://bestcf.pages.dev/random-region/HK/all.txt
