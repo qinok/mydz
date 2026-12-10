@@ -1,7 +1,7 @@
 // 相关环境变量(都是可选的, 可以都不填)
 // SUB_PATH | subpath  订阅token 
 // UUID     |    节点UU-ID  
-// IP_URL   |    优选IP地址池链接
+// IP_URL   |    优选IP地址文本链接
 // DISABLE_TROJAN | 是否关闭tro-jan协议, 设置为true时关闭，false开启，默认开启 
 // DISABLE_ECH | disable_ech  是否在订阅中关闭ECH, 设置为true时关闭，false开启，默认开启
 // ECH | ech  自定义ECH配置来源, 格式: 配置域名+DoH服务器, 默认使用 cloudflare-ech.com+https://dns.alidns.com/dns-query
