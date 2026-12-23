@@ -6,12 +6,20 @@
 //jp.qpt.us.ci:443#JP
 //sg.qpt.us.ci:443#SG
 //us.qpt.us.ci:443#US
+172.64.229.108:443#电信线路
+[2606:4700:ff00::3ecc:5a50]:443#电信IPV6
+104.224.156.119:443#移动线路
+[2606:4700:9b08::f1b3:d6a8]:443#移动IPV6
+43.161.253.137:443#HK
+3.112.67.101	60:443#JP
+129.154.49.132:443#SG
+173.249.200.97:443#US
 
-d1.qpt.nya.je:443#电信线路
-dx.qpt.nya.je:443#电信IPV6
-y1.qpt.nya.je:443#移动线路
-yd.qpt.nya.je:443#移动IPV6
-hk.qpt.nya.je:443#HK
-jp.qpt.nya.je:443#JP
-sg.qpt.nya.je:443#SG
-us.qpt.nya.je:443#US
+//d1.qpt.nya.je:443#电信线路
+//dx.qpt.nya.je:443#电信IPV6
+//y1.qpt.nya.je:443#移动线路
+//yd.qpt.nya.je:443#移动IPV6
+//hk.qpt.nya.je:443#HK
+//jp.qpt.nya.je:443#JP
+//sg.qpt.nya.je:443#SG
+//us.qpt.nya.je:443#US
