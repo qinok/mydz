@@ -2,7 +2,7 @@ d1.qpt.cc.cd:443#电信线路
 dx.qpt.cc.cd:443#电信IPV6
 y1.qpt.cc.cd:443#移动线路
 yd.qpt.cc.cd:443#移动IPV6
-hk.qpt.cc.cd:443#HK
+kr.qpt.cc.cd:443#KR
 jp.qpt.cc.cd:443#JP
 sg.qpt.cc.cd:443#SG
 us.qpt.cc.cd:443#US
