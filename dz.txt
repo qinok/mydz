@@ -15,12 +15,3 @@ us.qpt.cc.cd:443#US
 //35.73.153.172:443#JP
 //168.107.8.118:443#SG
 //173.249.200.97:443#US
-
-//d1.qpt.nya.je:443#电信线路
-//dx.qpt.nya.je:443#电信IPV6
-//y1.qpt.nya.je:443#移动线路
-//yd.qpt.nya.je:443#移动IPV6
-//hk.qpt.nya.je:443#HK
-//jp.qpt.nya.je:443#JP
-//sg.qpt.nya.je:443#SG
-//us.qpt.nya.je:443#US
